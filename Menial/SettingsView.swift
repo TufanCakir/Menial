@@ -47,7 +47,7 @@ struct SettingsView: View {
 
                 LabeledContent(
                     "System",
-                    value: "Khyra OS"
+                    value: "Menial OS"
                 )
 
                 LabeledContent(
@@ -57,5 +57,6 @@ struct SettingsView: View {
             }
         }
         .formStyle(.grouped)
+        .scrollContentBackground(.hidden)
     }
 }

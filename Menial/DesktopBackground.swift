@@ -20,44 +20,21 @@ struct DesktopBackground: View {
 
             ZStack {
 
-                // MARK: - Base
-
-                Color.black
-
-                // MARK: - Graphite
-
-                LinearGradient(
-                    colors: [
-                        Color(white: 0.02),
-                        Color(white: 0.12),
-                        Color(white: 0.04),
-                        Color(white: 0.01),
-                    ],
-                    startPoint: .topLeading,
-                    endPoint: .bottomTrailing
-                )
+                MenialTheme.wallpaper
 
                 // MARK: - Silver Light
 
                 RadialGradient(
-                    colors: [
-                        .white.opacity(0.24),
-                        .white.opacity(0.08),
-                        .clear,
-                    ],
+                    colors: MenialTheme.silverLight,
                     center: .topTrailing,
                     startRadius: 0,
                     endRadius: size * 0.85
                 )
 
-                // MARK: - Soft Reflection
+                // MARK: - Cobalt Reflection
 
                 RadialGradient(
-                    colors: [
-                        .white.opacity(0.14),
-                        .white.opacity(0.04),
-                        .clear,
-                    ],
+                    colors: MenialTheme.blueLight,
                     center: .bottomLeading,
                     startRadius: 0,
                     endRadius: size * 0.7
@@ -66,10 +43,7 @@ struct DesktopBackground: View {
                 // MARK: - Depth
 
                 RadialGradient(
-                    colors: [
-                        .clear,
-                        .black.opacity(0.45),
-                    ],
+                    colors: MenialTheme.vignette,
                     center: .center,
                     startRadius: size * 0.15,
                     endRadius: size * 0.8

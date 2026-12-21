@@ -60,7 +60,6 @@ struct DesktopView: View {
                     DesktopDock { app in
                         launch(app)
                     }
-                    .padding(.bottom, 16)
                 }
             }
             .animation(
@@ -86,6 +85,7 @@ struct DesktopView: View {
                         }
                     }
                 }
+                .menialTheme()
             }
         #endif
     }
@@ -94,9 +94,7 @@ struct DesktopView: View {
 
         HStack(spacing: 12) {
 
-            Image(systemName: "square.grid.2x2.fill")
-
-            Text("Menial OS")
+            Text("Menial")
                 .fontWeight(.semibold)
 
             Spacer()
@@ -110,10 +108,10 @@ struct DesktopView: View {
             }
         }
         .font(.system(size: 14))
-        .foregroundStyle(.white)
+        .foregroundStyle(MenialTheme.metal)
         .padding(.horizontal, 18)
         .padding(.vertical, 10)
-        .background(.black.opacity(0.25))
+        .background(MenialTheme.menu)
     }
 
     private func launch(_ app: DesktopApp) {

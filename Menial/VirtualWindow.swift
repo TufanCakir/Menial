@@ -54,19 +54,14 @@ struct VirtualWindow: View {
             width: windowWidth,
             height: windowHeight
         )
-        .background(.regularMaterial)
+        .background(MenialTheme.graphite)
         .clipShape(
-            RoundedRectangle(cornerRadius: 18)
+            RoundedRectangle(cornerRadius: MenialTheme.windowRadius)
         )
         .overlay {
-            RoundedRectangle(cornerRadius: 18)
-                .stroke(.white.opacity(0.15))
+            RoundedRectangle(cornerRadius: MenialTheme.windowRadius)
+                .stroke(MenialTheme.border)
         }
-        .shadow(
-            color: .black.opacity(0.35),
-            radius: 25,
-            y: 12
-        )
         .offset(currentOffset)
         .simultaneousGesture(
             TapGesture()
@@ -87,7 +82,7 @@ struct VirtualWindow: View {
             } label: {
 
                 Circle()
-                    .fill(.red)
+                    .fill(MenialTheme.close)
                     .frame(width: 16, height: 16)
             }
             .accessibilityLabel("Schließen")
@@ -102,7 +97,7 @@ struct VirtualWindow: View {
             } label: {
 
                 Circle()
-                    .fill(.green)
+                    .fill(MenialTheme.maximize)
                     .frame(width: 16, height: 16)
             }
             .accessibilityLabel("Fenstergröße ändern")
@@ -124,7 +119,7 @@ struct VirtualWindow: View {
         }
         .buttonStyle(.plain)
         .padding(14)
-        .background(.thinMaterial)
+        .background(MenialTheme.titleBar)
     }
 
     private var currentOffset: CGSize {
@@ -186,4 +181,13 @@ struct VirtualWindow: View {
             height: min(max(value.height, -maxY), maxY)
         )
     }
+}
+
+#Preview {
+    VirtualWindow(
+        app: .terminal,
+        availableSize: CGSize(width: 1200, height: 800),
+        onClose: {},
+        onFocus: {}
+    )
 }

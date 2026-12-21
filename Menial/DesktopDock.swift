@@ -11,65 +11,48 @@ struct DesktopDock: View {
 
     let onOpen: (DesktopApp) -> Void
 
-    @Environment(\.horizontalSizeClass)
-    private var sizeClass
-
-    private var iconSize: CGFloat {
-        sizeClass == .compact ? 46 : 58
-    }
-
     var body: some View {
 
-        HStack(spacing: 14) {
+        HStack {
 
             ForEach(DesktopApp.allCases) { app in
 
                 Button {
-
                     onOpen(app)
-
                 } label: {
 
                     Image(systemName: app.icon)
-                        .font(
-                            .system(
-                                size: iconSize * 0.48,
-                                weight: .medium
-                            )
-                        )
-                        .foregroundStyle(.white)
-                        .frame(
-                            width: iconSize,
-                            height: iconSize
-                        )
+                        .resizable()
+                        .foregroundStyle(MenialTheme.metal)
+                        .padding()
+                        .aspectRatio(1, contentMode: .fit)
                         .background(
-                            app.color.gradient,
+                            MenialTheme.iconBackground(for: app),
                             in: RoundedRectangle(
-                                cornerRadius: 15
+                                cornerRadius: MenialTheme.iconRadius
                             )
                         )
+                        .overlay {
+                            RoundedRectangle(
+                                cornerRadius: MenialTheme.iconRadius
+                            )
+                            .strokeBorder(MenialTheme.border)
+                        }
                 }
+
                 .buttonStyle(.plain)
+                .frame(maxWidth: .infinity)
                 .accessibilityLabel(app.title)
+
                 #if os(macOS)
                     .help(app.title)
                 #endif
             }
         }
-        .padding(12)
-        .background(
-            .ultraThinMaterial,
-            in: RoundedRectangle(cornerRadius: 25)
-        )
-        .overlay {
-            RoundedRectangle(cornerRadius: 25)
-                .stroke(.white.opacity(0.15))
-        }
-        .shadow(
-            color: .black.opacity(0.25),
-            radius: 15,
-            y: 8
-        )
+        .frame(maxWidth: .infinity)
+        .padding()
+        .padding(.horizontal)
+        .glassEffect()
     }
 }
 

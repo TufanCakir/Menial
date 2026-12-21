@@ -48,8 +48,8 @@ struct TerminalView: View {
 
             HStack {
 
-                Text("tufan@khyra:~ $")
-                    .foregroundStyle(.green)
+                Text("tufan@Menial:~ $")
+                    .foregroundStyle(MenialTheme.accent)
 
                 TextField("", text: $command)
                     .textFieldStyle(.plain)
@@ -64,8 +64,8 @@ struct TerminalView: View {
             .padding()
         }
         .font(.system(.body, design: .monospaced))
-        .foregroundStyle(.white)
-        .background(Color.black)
+        .foregroundStyle(MenialTheme.highlight)
+        .background(MenialTheme.console)
     }
 
     private func execute() {
@@ -115,7 +115,7 @@ struct TerminalView: View {
 
         case "version":
 
-            output.append("Khyra OS 1.0")
+            output.append("Menial 1.0")
 
         default:
 

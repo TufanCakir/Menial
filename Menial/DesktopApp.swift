@@ -43,17 +43,4 @@ enum DesktopApp: String, CaseIterable, Identifiable {
             "gearshape.fill"
         }
     }
-
-    var color: Color {
-        switch self {
-        case .files:
-            .blue
-        case .terminal:
-            .black
-        case .browser:
-            .indigo
-        case .settings:
-            .gray
-        }
-    }
 }

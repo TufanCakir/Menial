@@ -37,7 +37,7 @@ struct FilesView: View {
 
                         Image(systemName: "folder.fill")
                             .font(.system(size: 55))
-                            .foregroundStyle(.blue.gradient)
+                            .foregroundStyle(MenialTheme.accent.gradient)
 
                         Text(folder)
                             .font(.caption)
@@ -51,4 +51,8 @@ struct FilesView: View {
             maxHeight: .infinity
         )
     }
+}
+
+#Preview {
+    FilesView()
 }
