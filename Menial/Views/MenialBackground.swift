@@ -1,5 +1,5 @@
 //
-//  DesktopBackground.swift
+//  MenialBackground.swift
 //  Menial
 //
 //  Created by Tufan Cakir on 20.12.26.
@@ -7,22 +7,17 @@
 
 import SwiftUI
 
-struct DesktopBackground: View {
+struct MenialBackground: View {
 
     var body: some View {
 
         GeometryReader { geometry in
 
-            let size = max(
-                geometry.size.width,
-                geometry.size.height
-            )
+            let size = max(geometry.size.width, geometry.size.height)
 
             ZStack {
 
                 MenialTheme.wallpaper
-
-                // MARK: - Silver Light
 
                 RadialGradient(
                     colors: MenialTheme.silverLight,
@@ -31,16 +26,12 @@ struct DesktopBackground: View {
                     endRadius: size * 0.85
                 )
 
-                // MARK: - Cobalt Reflection
-
                 RadialGradient(
                     colors: MenialTheme.blueLight,
                     center: .bottomLeading,
                     startRadius: 0,
                     endRadius: size * 0.7
                 )
-
-                // MARK: - Depth
 
                 RadialGradient(
                     colors: MenialTheme.vignette,
@@ -51,10 +42,9 @@ struct DesktopBackground: View {
             }
         }
         .ignoresSafeArea()
-        .allowsHitTesting(false)
     }
 }
 
 #Preview {
-    DesktopBackground()
+    MenialBackground()
 }
