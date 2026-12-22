@@ -76,10 +76,10 @@ struct StartView: View {
                             Text("System")
                                 .tag("system")
 
-                            Text(verbatim: "English")
+                            Text("English")
                                 .tag("en")
 
-                            Text(verbatim: "German")
+                            Text("German")
                                 .tag("de")
                         }
 
