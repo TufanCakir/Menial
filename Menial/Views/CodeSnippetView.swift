@@ -54,18 +54,33 @@ struct CodeSnippetView: View {
 
             CopyButtonView(textToCopy: code)
 
-            ScrollView(.horizontal) {
-
-                Text(highlightedCode)
-                    .font(.body.monospaced())
-                    .textSelection(.enabled)
-            }
-            .padding()
-            .background(MenialTheme.wallpaper, in: shape)
-            .overlay {
-                shape.strokeBorder(MenialTheme.border, lineWidth: 3)
-            }
+            Text(highlightedCode)
+                .font(.body.monospaced())
+                .textSelection(.enabled)
+                .multilineTextAlignment(.leading)
+                .lineLimit(nil)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(
+                    maxWidth: .infinity,
+                    alignment: .leading
+                )
+                .padding()
+                .background(MenialTheme.wallpaper, in: shape)
+                .overlay {
+                    shape.strokeBorder(
+                        MenialTheme.border,
+                        lineWidth: 3
+                    )
+                }
         }
+    }
+
+    private var codeContent: some View {
+
+        Text(highlightedCode)
+            .font(.body.monospaced())
+            .textSelection(.enabled)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
     private var highlightedCode: AttributedString {

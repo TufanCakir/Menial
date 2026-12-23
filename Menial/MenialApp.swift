@@ -49,7 +49,7 @@ struct MenialApp: App {
             #endif
         }
         #if os(macOS)
-            .defaultSize(width: 1280, height: 800)
+            .defaultSize(width: 1440, height: 900)
         #endif
     }
 }

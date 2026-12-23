@@ -33,6 +33,7 @@ struct OnboardingView: View {
                 ScrollView {
                     content
                 }
+                .scrollIndicators(.hidden)
             }
             .frame(maxWidth: 480)
             .padding(.horizontal, 28)
