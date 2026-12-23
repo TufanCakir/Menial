@@ -9,8 +9,7 @@ import SwiftUI
 
 struct OnboardingView: View {
 
-    @AppStorage("hasCompletedOnboarding")
-    private var hasCompletedOnboarding = false
+    let onComplete: () -> Void
 
     @AppStorage("appLanguage")
     private var appLanguage = "system"
@@ -143,9 +142,8 @@ struct OnboardingView: View {
     private var startButton: some View {
 
         Button {
-            hasCompletedOnboarding = true
+            onComplete()
         } label: {
-
             Text("Get Started")
                 .font(.headline)
                 .foregroundStyle(MenialTheme.accent)
@@ -188,6 +186,6 @@ struct OnboardingView: View {
 }
 
 #Preview {
-    OnboardingView()
+    OnboardingView {}
         .preferredColorScheme(.dark)
 }

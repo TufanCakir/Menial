@@ -17,26 +17,17 @@ struct MenialApp: App {
     private var appLanguage = "system"
 
     var body: some Scene {
-
         WindowGroup {
-
             Group {
-
                 if hasCompletedOnboarding {
-
                     StartView()
-                        .transition(.opacity)
-
                 } else {
-
-                    OnboardingView()
-                        .transition(.opacity)
+                    OnboardingView {
+                        hasCompletedOnboarding = true
+                    }
                 }
             }
-            .animation(
-                .smooth(duration: 0.4),
-                value: hasCompletedOnboarding
-            )
+            .animation(.smooth, value: hasCompletedOnboarding)
             .environment(
                 \.locale,
                 appLanguage == "system"
