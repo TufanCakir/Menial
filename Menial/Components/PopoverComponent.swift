@@ -14,11 +14,6 @@ enum PopoverComponent {
             code: #"""
                 .popover(isPresented: $isOpen) {
                     Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
                     .presentationCompactAdaptation(.popover)
                 }
                 """#
@@ -27,11 +22,6 @@ enum PopoverComponent {
             id: "sheet",
             code: #"""
                 .popover(isPresented: $isOpen) {
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
                     Text("Popover")
                     .presentationCompactAdaptation(.sheet)
                 }
@@ -42,11 +32,6 @@ enum PopoverComponent {
             code: #"""
                 .popover(isPresented: $isOpen) {
                     Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
                     .presentationCompactAdaptation(.fullScreenCover)
                 }
                 """#
@@ -56,11 +41,6 @@ enum PopoverComponent {
             code: #"""
                 .popover(isPresented: $isOpen) {
                     Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
                     .presentationCompactAdaptation(.none)
                 }
                 """#
@@ -69,11 +49,6 @@ enum PopoverComponent {
             id: "automatic",
             code: #"""
                 .popover(isPresented: $isOpen) {
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
-                    Text("Popover")
                     Text("Popover")
                     .presentationCompactAdaptation(.automatic)
                 }

@@ -14,11 +14,6 @@ enum SheetComponent {
             code: #"""
                 .sheet(isPresented: $isOpen) {
                     Text("Sheet")
-                    Text("Sheet")
-                    Text("Sheet")
-                    Text("Sheet")
-                    Text("Sheet")
-                    Text("Sheet")
                 }
                 """#
         )

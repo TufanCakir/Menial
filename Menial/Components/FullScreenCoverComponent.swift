@@ -14,11 +14,6 @@ enum FullScreenCoverComponent {
             code: #"""
                 .fullScreenCover(isPresented: $isOpen) {
                     Text("Full Screen Cover")
-                    Text("Full Screen Cover")
-                    Text("Full Screen Cover")
-                    Text("Full Screen Cover")
-                    Text("Full Screen Cover")
-                    Text("Full Screen Cover")
                 }
                 """#
         )

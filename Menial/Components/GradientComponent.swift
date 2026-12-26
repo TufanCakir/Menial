@@ -1,11 +1,11 @@
 //
-//  LinearGradientComponent.swift
+//  GradientComponent.swift
 //  Menial
 //
 //  Created by Tufan Cakir on 25.12.26.
 //
 
-enum LinearGradientComponent {
+enum GradientComponent {
 
     static let snippets: [CodeSnippet] = [
 

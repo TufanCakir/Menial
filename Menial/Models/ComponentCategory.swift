@@ -12,7 +12,7 @@ enum ComponentCategory: String, CaseIterable, Identifiable {
     case button = "Button"
     case text = "Text"
     case textField = "TextField"
-    case linearGradient = "LinearGradient"
+    case gradient = "Gradient"
     case sheet = "Sheet"
     case popover = "Popover"
     case fullScreenCover = "FullScreenCover"
@@ -26,7 +26,7 @@ enum ComponentCategory: String, CaseIterable, Identifiable {
         case .button: ButtonComponent.snippets
         case .text: TextComponent.snippets
         case .textField: TextFieldCombonent.snippets
-        case .linearGradient: LinearGradientComponent.snippets
+        case .gradient: GradientComponent.snippets
         case .sheet: SheetComponent.snippets
         case .popover: PopoverComponent.snippets
         case .fullScreenCover: FullScreenCoverComponent.snippets
