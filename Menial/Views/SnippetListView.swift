@@ -18,7 +18,6 @@ struct SnippetListView: View {
             CodeSnippetView(
                 code: snippet.code
             )
-            .padding(.vertical, 12)
             .listRowBackground(Color.clear)
             .listRowSeparator(.hidden)
         }

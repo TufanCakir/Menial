@@ -27,10 +27,17 @@ struct CodeSnippetView: View {
         "foregroundStyle", "background", "borderedProminent",
         "bordered", "glass", "glassProminent", "borderless",
         "automatic", "plain", "leading", "body", "monospaced",
-        "infinity", "blue", "primary", "white", "center", "title", "title2",
+        "infinity", "blue", "primary", "black", "white", "center", "title",
+        "title2",
         "title3", "largeTitle", "callout", "caption", "caption2", "footnote",
         "headline", "subheadline", "default", "TextField", "text", "width",
-        "height", "textFieldStyle", "roundedBorder",
+        "height", "textFieldStyle", "roundedBorder", "LinearGradient", "colors",
+        "Gradient", "startPoint", "endPoint", "RadialGradient", "startRadius",
+        "endRadius", "AngularGradient", "EllipticalGradient",
+        "startRadiusFraction", "endRadiusFraction", "top", "bottom", "gradient",
+        "sheet", "isPresented", "isOpen", "OnboardingView", "onComplete",
+        "popover", "Popover", "presentationCompactAdaptation",
+        "fullScreenCover", "Alert", "alert", "message", "none",
     ]
 
     private static let operators: Set<String> = [

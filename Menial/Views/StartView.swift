@@ -9,6 +9,8 @@ import SwiftUI
 
 struct StartView: View {
 
+    @State private var showAlert = false
+
     @AppStorage("appLanguage") private var appLanguage = "system"
     @State private var text = ""
 
